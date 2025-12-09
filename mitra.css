@@ -1,0 +1,51 @@
+/*dashboard mitra*/
+  body { background-color: #2c01ffff; }
+    .dashboard-header { 
+        background: linear-gradient(135deg, #dd59efff, #10c9f2ff); 
+        color: #ffffffff; 
+        padding: 30px; 
+        border-radius: 12px; 
+        /* Hapus position: relative; */
+    }
+    .profile-img { 
+        width: 110px; 
+        height: 110px; 
+        border-radius: 50%; 
+        border: 3px solid #fff; 
+        object-fit: cover; 
+    }
+    .card { 
+        border-radius: 12px; 
+        background:linear-gradient(135deg, #e1b9e6ff, #8bccdbff); 
+        color: #f2f5f5ff; 
+        padding: 30px; 
+        border-radius: 12px;  
+    }
+    .promo-card img, .layanan-card img { 
+        height: 160px; 
+        object-fit: cover; 
+        border-radius: 12px 12px 0 0; 
+        width:100%; 
+    }
+    
+    /* STYLE TOMBOL LOGOUT (Hapus positioning absolute) */
+    .btn-logout-custom {
+        background: rgba(255, 255, 255, 0.2); 
+        color: #ffffff;
+        border: 1px solid rgba(255, 255, 255, 0.4);
+        padding: 5px 15px;
+        border-radius: 8px;
+        transition: background-color 0.3s;
+    }
+    .btn-logout-custom:hover {
+        background: #dd59efff; 
+        border-color: #ffffff;
+        color: #ffffff;
+    }
+    /* Style untuk menyejajarkan item di kanan atas */
+    .right-content {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-end; /* Memastikan isinya rata kanan */
+        gap: 10px; /* Jarak antara tombol dan foto */
+    }

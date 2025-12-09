@@ -1,0 +1,30 @@
+.main-header {
+    background: #2b7fff;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+}
+
+.navbar {
+    background: #03c29882;
+    border-bottom: 1px solid #8114ac;
+    padding: 10px 0;
+}
+
+.nav-menu {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+}
+
+.nav-menu a {
+    text-decoration: none;
+    color: #0215a6;
+}
+
+.btn-daftar {
+    padding: 6px 10px;
+    background: #2b7fff;
+    color: white;
+    border-radius: 4px;
+}
